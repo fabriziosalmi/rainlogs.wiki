@@ -1,0 +1,1 @@
+RainLogs · [Documentation](https://fabriziosalmi.github.io/rainlogs/) · [Issues](https://github.com/fabriziosalmi/rainlogs/issues) · Apache-2.0 · A tool for retention, residency and integrity: the compliance decisions stay yours
